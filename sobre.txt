@@ -1,0 +1,17 @@
+Nome do App: Catálogo de Filmes
+
+Descrição curta:
+Catálogo de filmes interativo que exibe trailers diretamente do YouTube.
+
+Descrição longa:
+O MovieCatalog é um aplicativo intuitivo que organiza e apresenta filmes de forma clara e prática. Cada filme possui informações detalhadas e permite assistir ao trailer diretamente no app, usando o player do YouTube em tela cheia e orientação horizontal. Ideal para quem quer explorar lançamentos e clássicos de maneira rápida e eficiente, tudo em um só lugar.
+
+Recursos principais:
+
+Catálogo de filmes com imagens e detalhes.
+
+Trailer de cada filme integrado via YouTube.
+
+Player em tela cheia com suporte a orientação horizontal.
+
+Interface simples e rápida, otimizada para dispositivos móveis.
